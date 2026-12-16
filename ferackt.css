@@ -1,21 +1,223 @@
-.main{
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    background-color: #f5f5f7;
+    color: #1a1a1a;
+    min-height: 100vh;
+}
+
+h1 {
+    text-align: center;
+    font-size: 28px;
+    font-weight: 800;
+    padding: 20px 0;
+}
+
+.main {
     display: flex;
     flex-direction: row;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px 40px;
+    gap: 24px;
     align-items: flex-start;
-    gap: 30px;               
-    padding: 0 20px;
 }
-.search{
-   display: flex;
-   justify-content: center;
-   margin: 20px 0;  
-}
-.checkboxiki{
+
+.w_filters {
     display: flex;
-    flex-direction: column;  
-    gap: 12px;               
-    width: 220px;            
-    padding: 15px;
-    border: 1px solid #ccc;
-    border-radius: 8px;
+    flex-direction: column;
+    gap: 16px;
+    width: 200px;
+    background: #fff;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+    position: sticky;
+    top: 20px;
+    align-self: flex-start;
+}
+
+.f_category {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.c_input {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 10px;
+    border-radius: 10px;
+}
+
+.c_input input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #333;
+}
+
+.c_input label {
+    font-size: 15px;
+    color: #333;
+}
+
+.f_price {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.f_price input[type="number"] {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1.5px solid #e0e0e0;
+    border-radius: 10px;
+    font-size: 14px;
+    background: #fafafa;
+}
+
+.w_main {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 0;
+    gap: 18px;
+}
+
+#search {
+    width: 100%;
+    padding: 14px 20px;
+    border: 2px solid #e8e8ee;
+    border-radius: 14px;
+    font-size: 16px;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.m_obj {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.m_obj div {
+    border-radius: 10px;
+    box-shadow: 0 6px 10px rgba(24, 24, 24, 0.25);
+    background: #fff;
+    overflow: hidden;
+}
+
+.m_obj img {
+    border-radius: 10px 10px 0 0;
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.m_obj p {
+    margin-bottom: 5px;
+    margin-left: 5px;
+}
+
+#add_obj {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    border: none;
+    background: #1a1a1a;
+    color: #fff;
+    font-size: 32px;
+    font-weight: 300;
+    box-shadow: 0 6px 20px rgba(24, 24, 24, 0.45);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+dialog {
+    margin: auto;
+    border: none;
+    border-radius: 20px;
+    padding: 28px;
+    width: min(420px, 92vw);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+    background: #fff;
+    color: #1a1a1a;
+}
+
+dialog h3 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 18px;
+    text-align: center;
+}
+
+dialog label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #666;
+    margin-bottom: 5px;
+    margin-top: 12px;
+    display: block;
+}
+
+dialog input,
+dialog select {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1.5px solid #e0e0e0;
+    border-radius: 10px;
+    font-size: 14px;
+    background: #fafafa;
+    color: #1a1a1a;
+}
+
+dialog button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    margin-top: 14px;
+    cursor: pointer;
+}
+
+#add {
+    width: 100%;
+    background: #1a1a1a;
+    color: #fff;
+    box-shadow: 0 4px 14px rgba(24, 24, 24, 0.35);
+}
+
+#close_btn {
+    width: 100%;
+    box-shadow: 0 4px 14px rgba(24, 24, 24, 0.25);
+    color: #555;
+    margin-top: 8px;
+}
+
+#err {
+    text-align: center;
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 12px;
+    min-height: 18px;
+    color: #1a1a1a;
+}
+
+.f_label {
+    text-align: center;
+    color: #333;
 }
