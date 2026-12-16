@@ -16,41 +16,55 @@
     </header>
 
 
+     <h1>AutoStrike</h1>
     <div class="main">
-        <div class="search">
-            <input type="text" placeholder="Поиск">
+        <div class="w_filters">
+            <div class="f_category">
+                <label class="f_label">Категории</label>
+                <div class="c_input">
+                    <input type="checkbox" id="c1">
+                    <label for="c1">Авто</label>
+                </div>
+                <div class="c_input">
+                    <input type="checkbox" id="c2">
+                    <label for="c2">Запчасти</label>
+                </div>
+                <div class="c_input">
+                    <input type="checkbox" id="c3">
+                    <label for="c3">Прочее</label>
+                </div>
+            </div>
+            <div class="f_price">
+                <label class="f_label">Цена</label>
+                <input type="number" id="ot" placeholder="От">
+                <input type="number" id="do" placeholder="До">
+            </div>
         </div>
 
-        <div class="checkboxiki">
-            <input type="checkbox" name="Категория 1" id="k1">
-            <label for="k1">
-                Категория 1
-            </label>
-            <input type="checkbox" name="Категория 2" id="k2">
-            <label for="k2">
-                Категория 2
-            </label>
-            <input type="checkbox" name="Категория 3" id="k3">
-            <label for="k3">
-                Категория 3
-            </label>
-            <div class = "ot_and_do"><input type="number" id="ot" placeholder="от">
-                <input type="number" id="do" placeholder="до">
-            </div>
-        </div>
-        <div id="maincart">
-            <div class="carta1">
-                <P class="pc"></P>
-                <P class="pt"></P>
-            </div>
-            <div class="carta2">
-                <P class="pc"></P>
-                <P class="pt"></P>
-            </div>
-            <div class="carta3">
-                <P class="pc"></P>
-                <P class="pt"></P>
-            </div>
+        <div class="w_main">
+            <input type="text" id="search" placeholder="Поиск...">
+            <div class="m_obj" id="productList"></div>
+
+            <button id="add_obj">+</button>
+            <dialog id="addProduct">
+                <h3>Добавление товара</h3>
+                <label for="add_title">Введите название</label>
+                <input type="text" id="add_title">
+                <label for="add_price">Введите цену</label>
+                <input type="number" id="add_price">
+                <label for="add_img">Добавьте картинку (ссылку/путь)</label>
+                <input type="text" id="add_img" placeholder="image/image1.jpg">
+                <label for="add_category">Выберите категорию</label>
+                <select id="add_category">
+                    <option value="" hidden disabled selected>Выберите категорию</option>
+                    <option value="авто">Авто</option>
+                    <option value="запчасти">Запчасти</option>
+                    <option value="прочее">Прочее</option>
+                </select>
+                <button id="add">Добавить</button>
+                <button id="close_btn">Закрыть</button>
+                <p id="err"></p>
+            </dialog>
         </div>
     </div>
 </body>
